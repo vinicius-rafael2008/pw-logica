@@ -1,17 +1,25 @@
-nota = input("digite seu nome: ")
-
-peso = int(input("peso"))
-altura = int(input("altura"))
-
-resultado 
+print("maior nota:", max(notas))
+print("menor nota:", min(notas))
 
 
+numeros =[]
 
-if imc < 18.5:
-    print("abaixo do peso:")
+for contador in range (10):
+    numero = int(input(f"digite o {contador  + 1} numero"))
+    numeros .append(numero)
 
-    if imc < 25:
-        print("peso normal:")
-        
-        if imc < 30:
-            print("sobrepeso")
+    pares =[]
+    impares = []
+
+    for numero in numeros:
+        if numero %2 ==0:
+            pares.append(numero)
+        else:
+            impares.append(numero)
+
+print("/nlista original", numeros)
+print("/nnumeros pares",pares)
+print("/nnumeros impares",impares)
+print("/nquantidade de pares", len(pares))
+print("/nquantidade de impares", len(impares))
+          
