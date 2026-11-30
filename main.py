@@ -1,25 +1,20 @@
-dia = int(input("digite um numero(1 - 7):" ))
+num1 =float(input("primeiro número:"))
+operacao = input("operacão (+, -,*,/):")
+num2 = float(input("Segundo Número: "))
 
-match dia:
-    case 1:
-        print("domingo")
-    case 2:
-        print("segunda-feira")
-    case 3:
-        print("Terça-feira")
-    case 4:
-        print("quarta-feira")
-    case 5:
-        print("quinta-feira")
-    case 6:
-        print("sexta-feira")
-    case 7:
-        print("Sábado")
+match operacao:
+    case "+":
+        print(f"resultado:{num1 + num2}")
+    case "-":
+        print(f"Resultado:{num1 - num2}")
+    case "*":
+        print(f"Resultado:{num1 * num2}")
+    case "/":
+        if num2 != 0:
+            print(f"Resultado:{num1 / num2}")
+        else:
+            print("Erro: divisão por zero!")
     case _:
-        print("dia invalido")
+        print("Operação invalida!")
 
-
-      
-
-
-
+        
