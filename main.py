@@ -1,20 +1,26 @@
-num1 =float(input("primeiro número:"))
-operacao = input("operacão (+, -,*,/):")
-num2 = float(input("Segundo Número: "))
+produtos = []
+precos =[]
 
-match operacao:
-    case "+":
-        print(f"resultado:{num1 + num2}")
-    case "-":
-        print(f"Resultado:{num1 - num2}")
-    case "*":
-        print(f"Resultado:{num1 * num2}")
-    case "/":
-        if num2 != 0:
-            print(f"Resultado:{num1 / num2}")
-        else:
-            print("Erro: divisão por zero!")
-    case _:
-        print("Operação invalida!")
+while True:
+    produto =input("/nNome do produto (ou 'sair'):")
 
-        
+    if produto.lower() == "sair":
+        break
+
+    preco = float(input(f"Preço de {produto}: R$ "))
+    produtos.append(produto)
+    precos.append(preco)
+    print(f"'{produto}' adicionado!")
+
+    print("/n==== LISTA DE COMPRAS ====")
+
+    if len(produtos) ==0:
+        produtos("lista vazia!")
+    else:
+        total = 0
+        for i in range(len(produtos)):
+            print(f"{i +1}.{produtos[i]} - R${precos [i]:.2f}")
+            total += precos[i]
+
+        print(f"/nTotal:R${total:.2f}")
+        print(f"quantidade de itens:{len(produtos)}")
